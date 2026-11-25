@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dcd8ff"/>
+      <stop offset=".55" stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#b8f1e7"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6758eb"/>
+      <stop offset="1" stop-color="#302b75"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="635" cy="182" r="128" fill="#fff" opacity=".36"/>
+  <circle cx="152" cy="672" r="172" fill="#fff" opacity=".3"/>
+  <path d="M80 900c32-188 147-290 320-290s288 102 320 290H80Z" fill="url(#shirt)"/>
+  <path d="M293 606c20 58 47 91 107 91 61 0 87-33 107-91l-107-48-107 48Z" fill="#d58a70"/>
+  <ellipse cx="400" cy="404" rx="178" ry="214" fill="#9b5b43"/>
+  <path d="M222 405c-31-137 35-265 176-274 135-8 216 85 184 265-20-42-34-101-34-158-56 46-170 74-294 66-1 35-11 71-32 101Z" fill="#171c2d"/>
+  <path d="M269 421c17-17 43-22 66-14" fill="none" stroke="#38231f" stroke-linecap="round" stroke-width="12"/>
+  <path d="M464 407c23-9 49-3 66 14" fill="none" stroke="#38231f" stroke-linecap="round" stroke-width="12"/>
+  <ellipse cx="306" cy="443" rx="10" ry="13" fill="#171c2d"/>
+  <ellipse cx="494" cy="443" rx="10" ry="13" fill="#171c2d"/>
+  <path d="M375 514c17 10 34 10 51 0" fill="none" stroke="#6b352e" stroke-linecap="round" stroke-width="10"/>
+  <path d="M334 580c38 26 94 26 132 0" fill="none" stroke="#f1c0a5" stroke-linecap="round" stroke-width="12"/>
+  <rect x="235" y="346" width="143" height="100" rx="40" fill="none" stroke="#24243c" stroke-width="13"/>
+  <rect x="422" y="346" width="143" height="100" rx="40" fill="none" stroke="#24243c" stroke-width="13"/>
+  <path d="M378 388h44" stroke="#24243c" stroke-width="12"/>
+  <text x="400" y="842" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3">VOTRE PHOTO ICI</text>
+</svg>
