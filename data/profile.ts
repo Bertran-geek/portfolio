@@ -1,6 +1,6 @@
 export const profile = {
-  name: "Votre Nom",
-  fullName: "[TON NOM COMPLET]",
+  name: "Bertrand Ouedrago",
+  fullName: "W Bertrand A Kader Ouedrago",
   title: "Développeur Full Stack · Analyste Programmeur",
   location: "Ouagadougou, Burkina Faso",
   intro:
@@ -8,7 +8,7 @@ export const profile = {
   availability: "Ouvert aux opportunités · CDI, freelance et remote",
   email: "[votre.email@example.com]",
   linkedin: "https://www.linkedin.com/in/votre-profil",
-  github: "https://github.com/votre-identifiant",
+  github: "https://github.com/Bertran-geek",
   whatsapp: "https://wa.me/22600000000",
   resumePath: "/cv.pdf",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://votre-portfolio.vercel.app",

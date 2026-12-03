@@ -61,7 +61,7 @@ public/
   favicon.svg
   images/
     og-image.svg
-    profile.svg              # Illustration à remplacer par votre portrait
+    profile.png              # Portrait affiché dans la section d'accueil
 ```
 
 ## Personnalisation
@@ -70,7 +70,7 @@ public/
 - **Expériences et études** : `data/experience.ts`.
 - **Compétences** : `data/skills.ts`. Git est listé comme compétence ; ne gardez que les outils que vous utilisez réellement.
 - **Projets, descriptions, technologies et liens de démo/GitHub** : `data/projects.ts`. Les projets d'entreprise sont décrits de façon volontairement générale.
-- **Photo** : remplacez `public/images/profile.svg` par votre portrait et adaptez la source dans `components/hero.tsx` (ainsi que son texte alternatif).
+- **Photo** : remplacez `public/images/profile.png` par votre portrait et adaptez son texte alternatif dans `components/hero.tsx`.
 - **CV** : placez votre CV PDF dans `public/cv.pdf`.
 - **Aperçu de partage** : personnalisez `public/images/og-image.svg`.
 

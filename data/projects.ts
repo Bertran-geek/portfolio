@@ -31,7 +31,7 @@ export const projects: Project[] = [
     technologies: ["Application web", "Gestion de données", "Santé"],
     visual: "campaign",
     featured: true,
-    links: { demo: "", github: "" },
+    links: { github: "https://github.com/Bertran-geek/Health-campain-Manager" },
   },
   {
     slug: "denomer-health-ia",
@@ -46,7 +46,7 @@ export const projects: Project[] = [
     technologies: ["IA", "Données", "Santé"],
     visual: "denomer",
     featured: true,
-    links: { demo: "", github: "" },
+    links: { github: "https://github.com/Bertran-geek/Health-IA" },
   },
   {
     slug: "mhealth-device-management",

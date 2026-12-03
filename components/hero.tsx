@@ -106,8 +106,8 @@ export function Hero() {
           <div className="relative overflow-hidden rounded-[2rem] border border-white/60 bg-gradient-to-br from-violet-100 via-white to-cyan-100 p-3 shadow-soft dark:border-white/10 dark:from-violet-950/50 dark:via-slate-900 dark:to-cyan-950/40">
             <div className="relative aspect-[4/4.5] overflow-hidden rounded-[1.5rem] bg-slate-100 dark:bg-slate-800">
               <Image
-                src="/images/profile.svg"
-                alt="Illustration de profil à remplacer par votre photo"
+                src="/images/profile.png"
+                alt="Portrait de Bertrand Ouedrago"
                 fill
                 priority
                 sizes="(max-width: 1024px) 80vw, 410px"

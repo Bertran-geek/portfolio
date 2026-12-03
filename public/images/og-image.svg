@@ -13,7 +13,7 @@
   <circle cx="925" cy="225" r="300" fill="url(#glow)"/>
   <circle cx="1065" cy="510" r="190" fill="#38d5c8" opacity=".1"/>
   <text x="100" y="180" fill="#38d5c8" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="7">PORTFOLIO · OUAGADOUGOU</text>
-  <text x="100" y="315" fill="#fff" font-family="Arial,sans-serif" font-size="68" font-weight="700">Votre Nom</text>
+  <text x="100" y="315" fill="#fff" font-family="Arial,sans-serif" font-size="56" font-weight="700">W Bertrand A Kader Ouedrago</text>
   <text x="100" y="395" fill="#c4c0ff" font-family="Arial,sans-serif" font-size="36">Développeur Full Stack</text>
   <text x="100" y="500" fill="#b9c1d1" font-family="Arial,sans-serif" font-size="24">Développement · Intégration · Applications web</text>
   <rect x="100" y="535" width="90" height="7" rx="4" fill="#38d5c8"/>
