@@ -43,20 +43,20 @@ export function Contact() {
         description="Une opportunité, une idée ou simplement envie d'échanger ? Laissez-moi un message."
       />
       <div className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
-        <aside className="rounded-3xl bg-slate-950 p-7 text-white dark:bg-white/[0.06] sm:p-9">
+        <aside className="rounded-3xl bg-[#30231d] p-7 text-white dark:bg-white/[0.06] sm:p-9">
           <p className="font-display text-xl font-semibold">Restons en contact.</p>
           <p className="mt-3 text-sm leading-7 text-slate-300 dark:text-slate-400">
             Je suis ouvert aux opportunités en CDI, aux missions freelance et aux collaborations à distance.
           </p>
           <a href={`mailto:${profile.email}`} className="mt-8 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.06] p-4 transition hover:bg-white/10">
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-cyan"><Mail size={18} /></span>
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-orange-200"><Mail size={18} /></span>
             <span className="min-w-0">
               <span className="block text-[10px] uppercase tracking-[0.15em] text-slate-400">Email</span>
               <span className="mt-1 block truncate text-sm font-medium">{profile.email}</span>
             </span>
           </a>
           <div className="mt-3 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.06] p-4">
-            <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-cyan"><MapPin size={18} /></span>
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-white/10 text-orange-200"><MapPin size={18} /></span>
             <span>
               <span className="block text-[10px] uppercase tracking-[0.15em] text-slate-400">Localisation</span>
               <span className="mt-1 block text-sm font-medium">{profile.location}</span>
@@ -64,7 +64,7 @@ export function Contact() {
           </div>
           <div className="mt-8 flex flex-wrap gap-4">
             {socialLinks.map((social) => (
-              <a key={social.label} href={social.href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs font-semibold text-slate-300 transition hover:text-cyan">
+              <a key={social.label} href={social.href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs font-semibold text-slate-300 transition hover:text-orange-200">
                 {social.label}<ArrowUpRight size={13} />
               </a>
             ))}

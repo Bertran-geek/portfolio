@@ -9,7 +9,7 @@ const icons = { PanelsTopLeft, Braces, Database, Workflow };
 
 export function Skills() {
   return (
-    <section id="skills" className="scroll-mt-28 bg-slate-100/70 py-20 dark:bg-white/[0.025] sm:py-28">
+    <section id="skills" className="scroll-mt-28 bg-[#f4eee8] py-20 dark:bg-white/[0.025] sm:py-28">
       <div className="section-wrap">
         <SectionHeading
           eyebrow="Compétences"
@@ -27,7 +27,7 @@ export function Skills() {
                 viewport={{ once: true, margin: "-50px" }}
                 transition={{ duration: 0.45, delay: index * 0.08 }}
                 whileHover={{ y: -5 }}
-                className="rounded-3xl border border-slate-200/80 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-slate-900/70"
+                className="rounded-3xl border border-orange-100/80 bg-white p-6 shadow-sm dark:border-white/10 dark:bg-slate-900/70"
               >
                 <div className="flex items-start justify-between">
                   <span className="grid h-11 w-11 place-items-center rounded-2xl bg-accent/10 text-accent dark:bg-cyan/10 dark:text-cyan">

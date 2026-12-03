@@ -2,12 +2,12 @@ import { Activity, ArrowUpRight, CreditCard, Database, HeartPulse, Layers3, Work
 import type { Project } from "@/data/projects";
 
 const visualConfig = {
-  campaign: { icon: Activity, label: "Campagnes mieux coordonnées", color: "from-violet-500/25 via-indigo-400/10 to-cyan-300/20", accent: "text-violet-500" },
-  denomer: { icon: Database, label: "Les données, plus accessibles", color: "from-cyan-400/25 via-teal-300/10 to-violet-400/20", accent: "text-teal-500" },
-  mhealth: { icon: HeartPulse, label: "Santé numérique", color: "from-rose-400/25 via-pink-300/10 to-violet-400/20", accent: "text-rose-500" },
-  transit: { icon: Layers3, label: "Outils métier intégrés", color: "from-blue-400/25 via-indigo-300/10 to-cyan-300/20", accent: "text-blue-500" },
-  ci: { icon: Workflow, label: "Livraisons plus fiables", color: "from-amber-400/25 via-orange-300/10 to-rose-300/20", accent: "text-orange-500" },
-  lagfo: { icon: CreditCard, label: "Paiement sécurisé", color: "from-emerald-400/25 via-teal-300/10 to-cyan-300/20", accent: "text-emerald-500" },
+  campaign: { icon: Activity, label: "Campagnes mieux coordonnées", color: "from-orange-300/30 via-orange-100/30 to-amber-200/35", accent: "text-orange-700 dark:text-orange-300" },
+  denomer: { icon: Database, label: "Les données, plus accessibles", color: "from-amber-300/35 via-orange-50/40 to-stone-200/45", accent: "text-amber-700 dark:text-amber-300" },
+  mhealth: { icon: HeartPulse, label: "Santé numérique", color: "from-rose-200/45 via-orange-100/30 to-amber-100/40", accent: "text-rose-700 dark:text-rose-300" },
+  transit: { icon: Layers3, label: "Outils métier intégrés", color: "from-stone-200/60 via-orange-100/30 to-amber-200/35", accent: "text-stone-700 dark:text-stone-300" },
+  ci: { icon: Workflow, label: "Livraisons plus fiables", color: "from-amber-300/30 via-orange-200/30 to-rose-200/40", accent: "text-orange-700 dark:text-orange-300" },
+  lagfo: { icon: CreditCard, label: "Paiement sécurisé", color: "from-orange-200/40 via-amber-100/35 to-stone-200/45", accent: "text-amber-700 dark:text-amber-300" },
 } as const;
 
 export function ProjectVisual({ project, compact = false }: { project: Project; compact?: boolean }) {

@@ -19,7 +19,7 @@ export function Projects() {
   );
 
   return (
-    <section id="projects" className="scroll-mt-28 bg-slate-100/70 py-20 dark:bg-white/[0.025] sm:py-28">
+    <section id="projects" className="scroll-mt-28 bg-[#f4eee8] py-20 dark:bg-white/[0.025] sm:py-28">
       <div className="section-wrap">
         <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
           <SectionHeading
@@ -34,7 +34,7 @@ export function Projects() {
                 type="button"
                 aria-pressed={filter === item}
                 onClick={() => setFilter(item)}
-                className={`rounded-full px-3 py-2 text-xs font-semibold transition sm:px-4 ${filter === item ? "bg-slate-900 text-white shadow-sm dark:bg-white dark:text-slate-950" : "text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"}`}
+                className={`rounded-full px-3 py-2 text-xs font-semibold transition sm:px-4 ${filter === item ? "bg-accent text-white shadow-sm dark:bg-cyan dark:text-[#2b1a12]" : "text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"}`}
               >
                 {item}
               </button>
@@ -51,7 +51,7 @@ export function Projects() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-40px" }}
               transition={{ duration: 0.4, delay: (index % 3) * 0.07 }}
-              className="group overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-sm transition-shadow hover:shadow-soft dark:border-white/10 dark:bg-slate-900/80"
+              className="group overflow-hidden rounded-3xl border border-orange-100 bg-white shadow-sm transition-shadow hover:shadow-soft dark:border-white/10 dark:bg-slate-900/80"
             >
               <Link href={`/projects/${project.slug}`} className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
                 <ProjectVisual project={project} compact />

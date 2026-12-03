@@ -13,7 +13,7 @@ export function Journey() {
         title="Expérience et apprentissage."
         description="Un parcours construit sur le terrain et prolongé par une formation continue."
       />
-      <div className="relative ml-3 space-y-8 border-l border-slate-200 pl-7 dark:border-white/10 sm:ml-5 sm:pl-10">
+      <div className="relative ml-3 space-y-8 border-l border-orange-200 pl-7 dark:border-white/10 sm:ml-5 sm:pl-10">
         {timeline.map((item, index) => {
           const Icon = item.type === "experience" ? BriefcaseBusiness : GraduationCap;
           return (
@@ -23,9 +23,9 @@ export function Journey() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.45, delay: index * 0.06 }}
-              className="relative rounded-3xl border border-slate-200/80 bg-white/80 p-5 shadow-sm dark:border-white/10 dark:bg-white/[0.035] sm:p-7"
+              className="relative rounded-3xl border border-orange-100 bg-white/90 p-5 shadow-sm dark:border-white/10 dark:bg-white/[0.035] sm:p-7"
             >
-              <span className="absolute -left-[2.4rem] top-7 grid h-9 w-9 place-items-center rounded-full border-4 border-paper bg-accent text-white dark:border-[#0a0d15] dark:bg-cyan dark:text-slate-950 sm:-left-[3.1rem]">
+              <span className="absolute -left-[2.4rem] top-7 grid h-9 w-9 place-items-center rounded-full border-4 border-paper bg-accent text-white dark:border-[#141210] dark:bg-cyan dark:text-slate-950 sm:-left-[3.1rem]">
                 <Icon size={15} />
               </span>
               <div className="flex flex-wrap items-center gap-2">

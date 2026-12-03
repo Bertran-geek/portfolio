@@ -38,9 +38,9 @@ export function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="rounded-2xl border border-slate-200/80 bg-white/70 p-4 text-center shadow-sm dark:border-white/10 dark:bg-white/[0.035] sm:p-6"
+              className="rounded-2xl border border-orange-100 bg-white/85 p-4 text-center shadow-sm dark:border-white/10 dark:bg-white/[0.035] sm:p-6"
             >
-              <p className="font-display text-2xl font-bold text-slate-950 dark:text-white sm:text-3xl">
+              <p className="font-display text-2xl font-bold text-accent dark:text-cyan sm:text-3xl">
                 {stat.value}
               </p>
               <p className="mt-2 text-[10px] leading-4 text-slate-500 dark:text-slate-400 sm:text-xs">

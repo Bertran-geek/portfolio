@@ -13,17 +13,17 @@
 
 body {
   min-height: 100vh;
-  background: #f7f8fc;
+  background: #faf8f5;
   color: #111827;
 }
 
 .dark body {
-  background: #0a0d15;
+  background: #141210;
   color: #f8fafc;
 }
 
 ::selection {
-  background: rgba(109, 93, 252, 0.2);
+  background: rgba(180, 83, 42, 0.2);
 }
 
 .section-wrap {
@@ -51,7 +51,7 @@ body {
 }
 
 .nav-link:hover {
-  color: #6d5dfc;
+  color: #b4532a;
 }
 
 .dark .nav-link {
@@ -59,7 +59,7 @@ body {
 }
 
 .dark .nav-link:hover {
-  color: #38d5c8;
+  color: #f0a477;
 }
 
 .icon-button {
@@ -75,8 +75,8 @@ body {
 
 .icon-button:hover {
   transform: translateY(-1px);
-  background: rgba(109, 93, 252, 0.08);
-  color: #6d5dfc;
+  background: rgba(180, 83, 42, 0.08);
+  color: #b4532a;
 }
 
 .dark .icon-button {
@@ -85,7 +85,7 @@ body {
 }
 
 .dark .icon-button:hover {
-  color: #38d5c8;
+  color: #f0a477;
 }
 
 .button-primary,
@@ -103,25 +103,25 @@ body {
 }
 
 .button-primary {
-  background: #6d5dfc;
+  background: #b4532a;
   color: white;
-  box-shadow: 0 9px 22px -12px rgba(109, 93, 252, 0.9);
+  box-shadow: 0 9px 22px -12px rgba(180, 83, 42, 0.75);
 }
 
 .button-primary:hover {
   transform: translateY(-2px);
-  background: #5948ee;
-  box-shadow: 0 14px 28px -13px rgba(109, 93, 252, 0.95);
+  background: #963f1e;
+  box-shadow: 0 14px 28px -13px rgba(150, 63, 30, 0.8);
 }
 
 .dark .button-primary {
-  background: #38cfc3;
-  color: #08201f;
-  box-shadow: 0 9px 22px -12px rgba(56, 213, 200, 0.75);
+  background: #f0a477;
+  color: #2b1a12;
+  box-shadow: 0 9px 22px -12px rgba(240, 164, 119, 0.55);
 }
 
 .dark .button-primary:hover {
-  background: #61e4d7;
+  background: #f6b58f;
 }
 
 .button-primary:disabled {
@@ -197,9 +197,9 @@ body {
 }
 
 .form-input:focus {
-  border-color: #6d5dfc;
+  border-color: #b4532a;
   background: white;
-  box-shadow: 0 0 0 3px rgba(109, 93, 252, 0.12);
+  box-shadow: 0 0 0 3px rgba(180, 83, 42, 0.12);
 }
 
 .form-input::placeholder {
@@ -213,8 +213,8 @@ body {
 }
 
 .dark .form-input:focus {
-  border-color: #38d5c8;
-  box-shadow: 0 0 0 3px rgba(56, 213, 200, 0.12);
+  border-color: #f0a477;
+  box-shadow: 0 0 0 3px rgba(240, 164, 119, 0.14);
 }
 
 .skip-link {

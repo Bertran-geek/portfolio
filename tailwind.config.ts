@@ -11,9 +11,9 @@ const config: Config = {
     extend: {
       colors: {
         ink: "#111827",
-        paper: "#f7f8fc",
-        accent: "#6d5dfc",
-        cyan: "#38d5c8",
+        paper: "#faf8f5",
+        accent: "#b4532a",
+        cyan: "#f0a477",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "sans-serif"],
@@ -24,7 +24,7 @@ const config: Config = {
       },
       backgroundImage: {
         "hero-glow":
-          "radial-gradient(ellipse at 70% 25%, rgba(109,93,252,.19), transparent 42%), radial-gradient(ellipse at 15% 65%, rgba(56,213,200,.11), transparent 38%)",
+          "radial-gradient(ellipse at 76% 24%, rgba(196,112,65,.14), transparent 42%), radial-gradient(ellipse at 12% 72%, rgba(235,190,154,.2), transparent 38%)",
       },
     },
   },
